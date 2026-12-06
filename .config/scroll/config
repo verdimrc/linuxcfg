@@ -37,6 +37,7 @@ default_border normal
 
 for_window [app_id=".*"] title_format "<b>%app_id</b>"
 for_window [app_id="chromium"] lua $scripts/fake_fullscreen.lua
+for_window [app_id="(?).*dosbox.*"] floating disable
 
 font pango:Ubuntu 14
 gaps inner 0
